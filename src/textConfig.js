@@ -1,20 +1,20 @@
 export const textConfig = {
   greeting: {
-    name: "Heyy, KutKut!",
-    message: "Click on the message to view my letter"
+    name: "Heyy, Samaderitaaaaaa!",
+    message: "Click on the message to view my letter",
   },
 
   letter: {
     title: "Read My Letter",
     subtitle: "Click to see your special letter",
-    recipient: "Dear KutKut",
+    recipient: "Dear Samadritaa",
 
     paragraphs: [
-      "Hey Samadritaa.. I wanted to make something special for you...",
-      "I hope this little surprise brings a smile to your face, just like you always bring to mine. I know this is my mistake but it does get better, Loveeeee Youuuuuuuuuuuuuuuuuuuuuuuuuuuu"
+      "Hieee samadritaa, Fist of all happy new year, i truly feel this year will be the best year yet especially with you hehehehehehe, This past year gave me many memories, but meeting you and being with you is something I truly cherish. Having you in my life makes everything feel brighter and more meaningful. Your smile, your care, and the way you treat me mean more than I can put into words. I hope this year brings you endless happiness, good health, and success in everything you do. May all your dreams slowly turn into reality, And I know I’m not perfect not the best, and I know I make mistakes and for that I’m truly sorry(dil se), I try hard to be better to grow and to be the man you deserve in your life.",
+      "But I PROMISE I'LL BE THE BEST MAN IN YOUR LIFE YOU HAVE EVER SEEN, YOU'LL LOOK BACK AND REMEMBER WITH A SMILE.",
+      "LOVEEEEE YOUUUUUUUUUU 💖"
     ],
-
-    signature: "Yours sincerely,\nMadam Ji/Samadritaaaaaaa"
+    signature: "Yours sincerely,\nMadam Ji/Samadritaaaaaaa",
   },
 
   gallery: {
@@ -22,11 +22,11 @@ export const textConfig = {
     subtitle: "Swipe to see more ✨",
     photos: [
       { src: "./images/pic1.gif", caption: "Thanks for always being there💕" },
-      { src: "./images/pic2.gif", caption: "Always making me smile 😊" },
-      { src: "./images/pic3.jpg", caption: "Hehe✨" }
+      { src: "./images/pic2.gif", caption: "You always make me feel special 😊" },
+      { src: "./images/pic3.jpg", caption: "Hehehehehe Thanks✨" },
     ],
     scrollIndicators: 3,
-    dividerIcon: "📷"
+    dividerIcon: "📷",
   },
 
   playlist: {
@@ -37,22 +37,22 @@ export const textConfig = {
         title: "Dil Cheeze Tujhe Dedi ",
         info: "Love u samadritaa",
         src: "./music/music1.mp3",
-        cover: "./musiccover/sam4.jpg"
+        cover: "./musiccover/sam4.jpg",
       },
       {
         title: "Sudhu Tomakei valobese  ",
         info: "Love u samadritaa",
         src: "./music/music2.mp3",
-        cover: "./musiccover/sam2.jpg"
+        cover: "./musiccover/sam2.jpg",
       },
       {
         title: "Dil Ka Jo Haal Hai",
         info: "love u samadritaa",
         src: "./music/music3.mp3",
-        cover: "./musiccover/sam3.jpeg"
-      }
+        cover: "./musiccover/sam3.jpeg",
+      },
     ],
-    dividerIcon: "🎧"
+    dividerIcon: "🎧",
   },
 
   game: {
@@ -62,6 +62,6 @@ export const textConfig = {
 
   ui: {
     envelopeHint: "Click to open",
-    envelopePreview: "💌 A letter for you..."
-  }
+    envelopePreview: "💌 A letter for you...",
+  },
 };
